@@ -10,8 +10,8 @@ sentiment_pipeline = pipeline("sentiment-analysis")
 nltk.download('vader_lexicon')
 sia = SentimentIntensityAnalyzer()
 
-client_id = "36117d449ce641fab05218c0523614bd"
-client_secret = "3bccaf37ffb546e0b2dcaef71bb95da7"
+client_id = "YOUR_CLIENT_ID"
+client_secret = "YOUR_CLIENT_SECRET"
     
 def music_genre_advanced(sentiment_result):
     label = sentiment_result['label']
@@ -35,7 +35,7 @@ def get_advanced_sentiment_score(user_input):
     return results[0] # a dictionary with label and score
 
 def get_user_feedback():
-    feedback = input("Do you like the playlist? (Yes/No/Rate 1-5):").strip().lower()
+    feedback = input("Do you like the playlist? (Yes/No/Rate 1-5): ").strip().lower()
     return feedback
 
 def load_user_history(user_id):
